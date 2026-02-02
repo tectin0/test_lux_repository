@@ -1,0 +1,5 @@
+button("test")
+
+if clicked() then
+	print("hello world")
+end
